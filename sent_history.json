@@ -1024,15 +1024,30 @@
     "sent_at": "2026-11-25T06:20:44.433847+00:00",
     "title": "Defect‐Engineered 2D Conductive Metal–Organic Frameworks with Interlayer Dislocations for Rapid and Selective Room‐Temperature Ammonia Sensing"
   },
+  "10.1002/adfm.79872": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-11-29T04:52:04.316470+00:00",
+    "title": "Sharp‐Interface NbO x /HfO 2 Bilayer Memristor Enabling Multilevel States and Synaptic Plasticity for Neuromorphic Computing"
+  },
   "10.1002/adfm.79887": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-11-27T06:02:10.950984+00:00",
     "title": "Illusory Polarization Reversal Reveals Tunable Actuation Polarity in Freestanding Ferroelectric Heterostructures"
   },
+  "10.1002/adfm.79897": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-11-29T04:52:04.316470+00:00",
+    "title": "Achieving Long Persistent Luminescence in Organic Materials for Light‐Modulated Electronic Devices"
+  },
   "10.1002/adfm.79900": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-11-27T06:02:10.950984+00:00",
     "title": "Polymer‐Contacted Ambipolar WSe 2 Transistors for Complementary Electronics"
+  },
+  "10.1002/adfm.79938": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-11-29T04:52:04.316470+00:00",
+    "title": "Atomic‐Scale Understanding of Ferroelectric Materials Enabled by Multimodal 4D‐STEM"
   },
   "10.1002/adma.73801": {
     "journal": "Advanced Materials",
@@ -1988,6 +2003,11 @@
     "journal": "Advanced Science",
     "sent_at": "2026-11-25T06:20:44.433847+00:00",
     "title": "Targeting the Microglial ApoE‐C1q Axis Modulates Synaptic Pruning Homeostasis to Ameliorate Traumatic Brain Injury‐Induced Cognitive Impairment"
+  },
+  "10.1002/advs.78934": {
+    "journal": "Advanced Science",
+    "sent_at": "2026-11-29T04:52:04.316470+00:00",
+    "title": "Brain‐Tumor Neural Circuits in Peripheral Tumor Progression: Mechanisms and Therapeutic Implications"
   },
   "10.1021/acsnano.5c06178": {
     "journal": "ACS Nano",

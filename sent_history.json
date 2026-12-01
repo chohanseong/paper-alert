@@ -709,6 +709,11 @@
     "sent_at": "2026-10-23T02:47:24.329812+00:00",
     "title": "Exceptional Electro‐Optic Coefficient Unlocked via Polarization Swaying in KNbO 3 Thin Films"
   },
+  "10.1002/adfm.79091": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-01T13:23:36.701507+00:00",
+    "title": "Multi‐Physics Field Coupling for Optimized MOCVD Growth of Wafer‐Scale 2D Transition Metal Dichalcogenides"
+  },
   "10.1002/adfm.79095": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-10-16T02:30:37.725495+00:00",
@@ -1004,6 +1009,16 @@
     "sent_at": "2026-11-26T06:12:20.131354+00:00",
     "title": "Reconfigurable Diffusive Single‐Memristor for Fully Memristive Reservoir Computing"
   },
+  "10.1002/adfm.79827": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-01T13:23:36.701507+00:00",
+    "title": "Composition‐Driven (012) Orientation of Bi‐Sb Alloy Contacts for Enhanced Interfacial Coupling With Monolayer MoS 2"
+  },
+  "10.1002/adfm.79833": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-01T13:23:36.701507+00:00",
+    "title": "The Role of Defect‐Band Alignment in the Electrical Stability of 2D FETs: Analysis and Design Guidelines"
+  },
   "10.1002/adfm.79840": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-11-24T07:48:53.401041+00:00",
@@ -1048,6 +1063,16 @@
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-11-29T04:52:04.316470+00:00",
     "title": "Atomic‐Scale Understanding of Ferroelectric Materials Enabled by Multimodal 4D‐STEM"
+  },
+  "10.1002/adfm.79975": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-01T13:23:36.701507+00:00",
+    "title": "Capillary‐Driven Self‐Assembly of Semicylindrical Core–Shell Heterojunction Nanowires for High‐Gain Ambipolar Polymer Logic"
+  },
+  "10.1002/adfm.80038": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-01T13:23:36.701507+00:00",
+    "title": "Acorus Tatarinowii ‐Derived Extracellular Vesicles Modulate the Blood‐Brain Barrier and Alleviate Alzheimer's Disease‐Associated Depression"
   },
   "10.1002/adma.73801": {
     "journal": "Advanced Materials",
@@ -1508,6 +1533,31 @@
     "journal": "Advanced Materials",
     "sent_at": "2026-11-25T06:20:44.433847+00:00",
     "title": "Task‐Oriented Co‐Design of Optoelectronic Synaptic Devices: From Physical Mechanisms to System Integration"
+  },
+  "10.1002/adma.75851": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-01T13:23:36.701507+00:00",
+    "title": "Engineering Material and Device Dynamics Toward Neuromorphic Intelligence"
+  },
+  "10.1002/adma.75868": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-01T13:23:36.701507+00:00",
+    "title": "Charge and Spin Photogalvanic Effects in the p ‐Wave Magnet NiI 2"
+  },
+  "10.1002/adma.75881": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-01T13:23:36.701507+00:00",
+    "title": "Critical Bottlenecks in Ferroelectric Neuromorphic Integration"
+  },
+  "10.1002/adma.75901": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-01T13:23:36.701507+00:00",
+    "title": "Spatial Colorimetry of Electrochemical States in Organic Electrochemical Transistors"
+  },
+  "10.1002/adma.75902": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-01T13:23:36.701507+00:00",
+    "title": "Reconfigurable Ferroelectric Van der Waals Heterostructure for Noise‐Robust Neuromorphic Motion Inference"
   },
   "10.1002/advs.202519007": {
     "journal": "Advanced Science",
@@ -2199,10 +2249,20 @@
     "sent_at": "2026-09-17T02:42:54.625155+00:00",
     "title": "Nonsurgical Platelet Membrane-Decorated Gold Yarnball Brain Antenna for In Situ Nitric Oxide Generation and Neuronal Regeneration"
   },
+  "10.1021/acsnano.6c12212": {
+    "journal": "ACS Nano",
+    "sent_at": "2026-12-01T13:23:36.701507+00:00",
+    "title": "ScAlN/GaN Ferroelectric Capacitors with High Read Current and Large ON/OFF Ratio for High-Temperature In-Memory Computing"
+  },
   "10.1021/acsnano.6c12325": {
     "journal": "ACS Nano",
     "sent_at": "2026-11-08T03:41:35.439129+00:00",
     "title": "Antiambipolar and Bidirectional Photoresponse in Ternary van der Waals Heterostructure Transistors"
+  },
+  "10.1021/acsnano.6c12402": {
+    "journal": "ACS Nano",
+    "sent_at": "2026-12-01T13:23:36.701507+00:00",
+    "title": "Low-Temperature, Wafer-Scale High-Performance Ambipolar Oxide-Thin-Film Transistors for Reconfigurable Circuits"
   },
   "10.1021/acsnano.6c12433": {
     "journal": "ACS Nano",
@@ -2828,6 +2888,11 @@
     "journal": "Nature Nanotechnology",
     "sent_at": "2026-11-10T05:29:24.921614+00:00",
     "title": "Dynamic electrical control of on-chip second-harmonic generation with ferroelectric NbOBr2"
+  },
+  "10.1038/s41565-026-02333-8": {
+    "journal": "Nature Nanotechnology",
+    "sent_at": "2026-12-01T13:23:36.701507+00:00",
+    "title": "Structural plasticity of a dissipative neuromorphic material enables temporal information processing"
   },
   "10.1038/s41565-026-02340-9": {
     "journal": "Nature Nanotechnology",

@@ -1574,6 +1574,11 @@
     "sent_at": "2026-12-01T13:23:36.701507+00:00",
     "title": "Reconfigurable Ferroelectric Van der Waals Heterostructure for Noise‐Robust Neuromorphic Motion Inference"
   },
+  "10.1002/adma.75980": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-04T12:18:39.650732+00:00",
+    "title": "Van der Waals Contacts for Two‐Dimensional Transistors via a Metallized Mo x Re (1− x ) S 2 Buffer Layer"
+  },
   "10.1002/advs.202519007": {
     "journal": "Advanced Science",
     "sent_at": "2026-09-30T03:16:48.007856+00:00",
@@ -2158,6 +2163,11 @@
     "journal": "ACS Nano",
     "sent_at": "2026-11-11T03:58:59.261539+00:00",
     "title": "Truly Asynchronous and One-Hot Constraint Probabilistic Potts Computing with Floating-Body Metal–Oxide–Semiconductor Field-Effect Transistors"
+  },
+  "10.1021/acsnano.6c08315": {
+    "journal": "ACS Nano",
+    "sent_at": "2026-12-04T12:18:39.650732+00:00",
+    "title": "Mitochondrial ATP/Redox Nanoengine Restores Cochlear Redox Homeostasis to Counteract Noise-Induced Hearing Loss via Bioenergetic Rescue"
   },
   "10.1021/acsnano.6c08339": {
     "journal": "ACS Nano",
@@ -2873,6 +2883,11 @@
     "journal": "Nature Communications",
     "sent_at": "2026-11-22T04:22:10.981089+00:00",
     "title": "Episodic memory consolidation by reactivation of human concept neurons during sleep reflects contents, not sequence of events"
+  },
+  "10.1038/s41467-026-79545-y": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-04T12:18:39.650732+00:00",
+    "title": "First-order polarization process as an alternative to antiferroelectricity"
   },
   "10.1038/s41467-026-79568-5": {
     "journal": "Nature Communications",

@@ -2904,6 +2904,11 @@
     "sent_at": "2026-11-22T04:22:10.981089+00:00",
     "title": "Localized strain-engineered 1D electron guides in 2D MoS2 devices with synaptic memory and high-mobility transistor functionalities"
   },
+  "10.1038/s41467-026-80147-x": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-05T05:28:29.790254+00:00",
+    "title": "Ferroelectric interlayer excitons with spatially programmable dipoles in bilayer WSe2"
+  },
   "10.1038/s41563-026-02719-y": {
     "journal": "Nature Materials",
     "sent_at": "2026-08-28T08:14:15.270527+00:00",
@@ -3119,6 +3124,11 @@
     "sent_at": "2026-09-05T02:15:57.083883+00:00",
     "title": "Structural basis for modulation of group III mGlu receptors by transsynaptic interactions"
   },
+  "10.1126/sciadv.aed4947": {
+    "journal": "Science Advances",
+    "sent_at": "2026-12-05T05:28:29.790254+00:00",
+    "title": "Nicotinic signaling drives silent synapse maturation in the developing prefrontal cortex"
+  },
   "10.1126/sciadv.aed6236": {
     "journal": "Science Advances",
     "sent_at": "2026-08-09T01:05:59.833279+00:00",
@@ -3158,6 +3168,11 @@
     "journal": "Science Advances",
     "sent_at": "2026-10-01T03:23:37.966140+00:00",
     "title": "Electronic profiling of neuronal extracellular vesicles enables early prediction of Parkinson’s disease"
+  },
+  "10.1126/sciadv.aee7174": {
+    "journal": "Science Advances",
+    "sent_at": "2026-12-05T05:28:29.790254+00:00",
+    "title": "Extracellular ATP/P2X7R signaling drives early neuroinflammation and neuronal hyperexcitability in an Alzheimer’s disease mouse model"
   },
   "10.1126/sciadv.aee9298": {
     "journal": "Science Advances",
@@ -3374,6 +3389,11 @@
     "sent_at": "2026-12-03T23:03:38.638235+00:00",
     "title": "Confined charge diffusion in lead-free perovskite heterojunction for high-resolution helical CT imaging"
   },
+  "10.1126/sciadv.aej3160": {
+    "journal": "Science Advances",
+    "sent_at": "2026-12-05T05:28:29.790254+00:00",
+    "title": "Nanosecond magnetic dynamics–enabled integration of neuron and dendrite functions in single VC-MTJ device for spiking neural networks"
+  },
   "10.1126/sciadv.aej3331": {
     "journal": "Science Advances",
     "sent_at": "2026-11-21T05:00:16.326408+00:00",
@@ -3383,6 +3403,11 @@
     "journal": "Science Advances",
     "sent_at": "2026-11-12T05:07:54.614268+00:00",
     "title": "Incomplete synaptic vesicle priming functionally disconnects CA1 pyramidal cells"
+  },
+  "10.1126/sciadv.aej6790": {
+    "journal": "Science Advances",
+    "sent_at": "2026-12-05T05:28:29.790254+00:00",
+    "title": "A structure-trace framework for identifying neuromorphic computing advantages"
   },
   "10.1126/sciadv.aej9472": {
     "journal": "Science Advances",

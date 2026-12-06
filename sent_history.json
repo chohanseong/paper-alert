@@ -1069,6 +1069,16 @@
     "sent_at": "2026-11-29T04:52:04.316470+00:00",
     "title": "Atomic‐Scale Understanding of Ferroelectric Materials Enabled by Multimodal 4D‐STEM"
   },
+  "10.1002/adfm.79947": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-06T05:04:17.714815+00:00",
+    "title": "Adaptive Ionic Dynamics in Graphene‐Channel Ion‐Gel Synaptic Transistors for Neuromorphic Reservoir Computing and Noise‐Robust Speech Recognition"
+  },
+  "10.1002/adfm.79963": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-06T05:04:17.714815+00:00",
+    "title": "Van der Waals Integration of β ‐Ga 2 O 3 Nanomembrane and MoS 2 Monolayer for Scalable Field‐Effect Transistors and Dual‐Band Optical Detection"
+  },
   "10.1002/adfm.79969": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-02T19:28:37.045480+00:00",
@@ -1088,6 +1098,21 @@
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-02T19:28:37.045480+00:00",
     "title": "Selective Amplification of Anisotropic Photoresponse and Optoelectronic Synaptic Plasticity in a‐TiO 2 /ReS 2 Heterostructures"
+  },
+  "10.1002/adfm.80084": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-06T05:04:17.714815+00:00",
+    "title": "Anion‐Affinity Programming of Synaptic Memory Timescales in Organic Electrochemical Transistors"
+  },
+  "10.1002/adfm.80088": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-06T05:04:17.714815+00:00",
+    "title": "Nanoparticle Engineering of Water‐Processable Poly(3‐hexylthiophene) Enables High‐Performance Organic Electrochemical Transistors"
+  },
+  "10.1002/adfm.80105": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-06T05:04:17.714815+00:00",
+    "title": "Doping Engineering Regulates Electronic Transitions and Defect States for Deep‐Ultraviolet Optoelectronic Synapses Toward Fingerprint Recognition in Complex Environments"
   },
   "10.1002/adma.73801": {
     "journal": "Advanced Materials",
@@ -2903,6 +2928,11 @@
     "journal": "Nature Communications",
     "sent_at": "2026-11-22T04:22:10.981089+00:00",
     "title": "Localized strain-engineered 1D electron guides in 2D MoS2 devices with synaptic memory and high-mobility transistor functionalities"
+  },
+  "10.1038/s41467-026-79948-x": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-06T05:04:17.714815+00:00",
+    "title": "Neuronal coupling of CG and non-CG DNA methylation is an evolutionarily conserved mechanism linking aging, development, and synaptic function"
   },
   "10.1038/s41467-026-80147-x": {
     "journal": "Nature Communications",

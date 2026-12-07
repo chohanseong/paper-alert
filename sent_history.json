@@ -2069,6 +2069,11 @@
     "sent_at": "2026-11-19T05:18:14.683653+00:00",
     "title": "Microfabrication Route Shapes Morphology and Performance in PEDOT:PSS Organic Electrochemical Transistors"
   },
+  "10.1002/advs.78820": {
+    "journal": "Advanced Science",
+    "sent_at": "2026-12-07T05:30:35.982956+00:00",
+    "title": "Tracking Ferroelectric Polarization During Epitaxial Integration of BaTiO 3 Thin Films on Silicon Templates"
+  },
   "10.1002/advs.78839": {
     "journal": "Advanced Science",
     "sent_at": "2026-11-28T05:43:39.531609+00:00",
@@ -2118,6 +2123,21 @@
     "journal": "Advanced Science",
     "sent_at": "2026-11-30T05:29:03.443554+00:00",
     "title": "A Biomimetic Nanomedicine Targeting the Heart‐Brain Axis for Antidepressant Therapy"
+  },
+  "10.1002/advs.79087": {
+    "journal": "Advanced Science",
+    "sent_at": "2026-12-07T05:30:35.982956+00:00",
+    "title": "A Multidimensional Electrophysiological Framework Reveals Nonlinear Population‐Level Trajectories of Functional Maturation in hiPSC‐Derived Dopaminergic Neurons"
+  },
+  "10.1002/advs.79161": {
+    "journal": "Advanced Science",
+    "sent_at": "2026-12-07T05:30:35.982956+00:00",
+    "title": "Microfluidic Cooling for Chip‐Scale Thermal Management in High‐Power‐Density Electronics: Structural, Material, and Integration Strategies"
+  },
+  "10.1002/advs.79176": {
+    "journal": "Advanced Science",
+    "sent_at": "2026-12-07T05:30:35.982956+00:00",
+    "title": "Wireless Activation of Retinal Ganglion Cells Ex Vivo With Magnetoelectric Nanoparticles"
   },
   "10.1021/acsnano.5c06178": {
     "journal": "ACS Nano",
@@ -2938,6 +2958,11 @@
     "journal": "Nature Communications",
     "sent_at": "2026-12-05T05:28:29.790254+00:00",
     "title": "Ferroelectric interlayer excitons with spatially programmable dipoles in bilayer WSe2"
+  },
+  "10.1038/s41467-026-80330-0": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-07T05:30:35.982956+00:00",
+    "title": "High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing"
   },
   "10.1038/s41563-026-02719-y": {
     "journal": "Nature Materials",

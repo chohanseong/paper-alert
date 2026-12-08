@@ -1064,6 +1064,11 @@
     "sent_at": "2026-11-27T06:02:10.950984+00:00",
     "title": "Polymer‐Contacted Ambipolar WSe 2 Transistors for Complementary Electronics"
   },
+  "10.1002/adfm.79928": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-08T09:15:02.557955+00:00",
+    "title": "Oscillator‐Mediated Collective Generation of Skyrmions in an Antiferromagnetic Nanoconstriction"
+  },
   "10.1002/adfm.79938": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-11-29T04:52:04.316470+00:00",
@@ -1089,6 +1094,11 @@
     "sent_at": "2026-12-01T13:23:36.701507+00:00",
     "title": "Capillary‐Driven Self‐Assembly of Semicylindrical Core–Shell Heterojunction Nanowires for High‐Gain Ambipolar Polymer Logic"
   },
+  "10.1002/adfm.79998": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-08T09:15:02.557955+00:00",
+    "title": "Material and Circuit Routes to Muller C‐Elements in Organic Mixed Ionic–Electronic Conductors"
+  },
   "10.1002/adfm.80038": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-01T13:23:36.701507+00:00",
@@ -1109,10 +1119,20 @@
     "sent_at": "2026-12-06T05:04:17.714815+00:00",
     "title": "Nanoparticle Engineering of Water‐Processable Poly(3‐hexylthiophene) Enables High‐Performance Organic Electrochemical Transistors"
   },
+  "10.1002/adfm.80104": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-08T09:15:02.557955+00:00",
+    "title": "Visible‐Light‐Absorbing 2D Molecular Ferroelectric Toward Broadband and Highly Sensitive Polarized Photodetection"
+  },
   "10.1002/adfm.80105": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-06T05:04:17.714815+00:00",
     "title": "Doping Engineering Regulates Electronic Transitions and Defect States for Deep‐Ultraviolet Optoelectronic Synapses Toward Fingerprint Recognition in Complex Environments"
+  },
+  "10.1002/adfm.80108": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-08T09:15:02.557955+00:00",
+    "title": "Data‐Driven Autocalibration of a Dynamic Compact Model for Resistive Switching Memories"
   },
   "10.1002/adma.73801": {
     "journal": "Advanced Materials",
@@ -1603,6 +1623,26 @@
     "journal": "Advanced Materials",
     "sent_at": "2026-12-04T12:18:39.650732+00:00",
     "title": "Van der Waals Contacts for Two‐Dimensional Transistors via a Metallized Mo x Re (1− x ) S 2 Buffer Layer"
+  },
+  "10.1002/adma.76006": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-08T09:15:02.557955+00:00",
+    "title": "Dual Kinetic‐Thermodynamic Modulation for Energy‐Efficient and Low‐Noise Ionic Neuromorphic Synapse Arrays"
+  },
+  "10.1002/adma.76026": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-08T09:15:02.557955+00:00",
+    "title": "Oriented and Self‐Passivated Perovskite Thick Films via Dynamic Heterotemplated Growth for Monolithic Low‐Dose X‐Ray Detectors"
+  },
+  "10.1002/adma.76030": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-08T09:15:02.557955+00:00",
+    "title": "Engineering Hysteresis in Organic Electrochemical Transistors for Multifunctional Iono‐Electronics"
+  },
+  "10.1002/adma.76040": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-08T09:15:02.557955+00:00",
+    "title": "Pressure‐Coupled Optical Synapse Enabled by Ferroelectric Polymer Bulk‐Heterojunction Phototransistor for Sensory‐Adaptive Reservoir Computing"
   },
   "10.1002/advs.202519007": {
     "journal": "Advanced Science",
@@ -2444,6 +2484,11 @@
     "sent_at": "2026-10-14T02:55:50.168299+00:00",
     "title": "Emergent Phenomena in Wurtzite Ferroelectric Semiconductors"
   },
+  "10.1021/acsnano.6c15944": {
+    "journal": "ACS Nano",
+    "sent_at": "2026-12-08T09:15:02.557955+00:00",
+    "title": "Attojoule-Level Zwitterionic Hydrogel-Gated Transistors for Multimodal Visual-Tactile Neuromorphic Perception"
+  },
   "10.1021/acsnano.6c15970": {
     "journal": "ACS Nano",
     "sent_at": "2026-10-30T03:46:58.567202+00:00",
@@ -2964,6 +3009,11 @@
     "sent_at": "2026-12-07T05:30:35.982956+00:00",
     "title": "High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing"
   },
+  "10.1038/s41467-026-80577-7": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-08T09:15:02.557955+00:00",
+    "title": "Ferroelectric transistor and dipole-valve based on atomically thin α-In2Se3"
+  },
   "10.1038/s41563-026-02719-y": {
     "journal": "Nature Materials",
     "sent_at": "2026-08-28T08:14:15.270527+00:00",
@@ -2993,6 +3043,11 @@
     "journal": "Nature Materials",
     "sent_at": "2026-12-03T23:03:38.638235+00:00",
     "title": "Single-scan three-dimensional atomic imaging via electron ptychographic interferometry"
+  },
+  "10.1038/s41563-026-02826-w": {
+    "journal": "Nature Materials",
+    "sent_at": "2026-12-08T09:15:02.557955+00:00",
+    "title": "A sliding ferroelectric resonant tunnel junction"
   },
   "10.1038/s41565-026-02280-4": {
     "journal": "Nature Nanotechnology",

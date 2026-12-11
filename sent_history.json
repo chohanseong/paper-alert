@@ -1064,6 +1064,11 @@
     "sent_at": "2026-11-27T06:02:10.950984+00:00",
     "title": "Polymer‐Contacted Ambipolar WSe 2 Transistors for Complementary Electronics"
   },
+  "10.1002/adfm.79925": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-11T13:01:43.908765+00:00",
+    "title": "Multifunctional Integrated Semiconductor Devices Enabled by Charge‐State‐Mediated Floating Gate Transistors"
+  },
   "10.1002/adfm.79928": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-08T09:15:02.557955+00:00",
@@ -1109,6 +1114,11 @@
     "sent_at": "2026-12-02T19:28:37.045480+00:00",
     "title": "Selective Amplification of Anisotropic Photoresponse and Optoelectronic Synaptic Plasticity in a‐TiO 2 /ReS 2 Heterostructures"
   },
+  "10.1002/adfm.80046": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-11T13:01:43.908765+00:00",
+    "title": "A 2D Platinum(II)‐Acetylide Framework as an Optically Addressable Multi‐State Analog Switching Layer for Neuromorphic Photonics"
+  },
   "10.1002/adfm.80084": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-06T05:04:17.714815+00:00",
@@ -1118,6 +1128,11 @@
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-06T05:04:17.714815+00:00",
     "title": "Nanoparticle Engineering of Water‐Processable Poly(3‐hexylthiophene) Enables High‐Performance Organic Electrochemical Transistors"
+  },
+  "10.1002/adfm.80094": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-11T13:01:43.908765+00:00",
+    "title": "Aluminum‐Microarray‐Engineered Optoelectronic Synaptic Transistors with Excitatory‐Inhibitory Coupling for Retina‐Inspired Machine Vision"
   },
   "10.1002/adfm.80104": {
     "journal": "Advanced Functional Materials",
@@ -1138,6 +1153,11 @@
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-09T08:51:23.201262+00:00",
     "title": "Neuromorphic Synapses Enabled by a Chiral Topological Semimetal"
+  },
+  "10.1002/adfm.80169": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-11T13:01:43.908765+00:00",
+    "title": "STT‐MRAM Spiking Sensor for Neuromorphic Cross‐Modal Magneto‐Thermal Perception"
   },
   "10.1002/adma.73801": {
     "journal": "Advanced Materials",
@@ -1653,6 +1673,11 @@
     "journal": "Advanced Materials",
     "sent_at": "2026-12-09T08:51:23.201262+00:00",
     "title": "A Stretchable Layered Bipolar Electrolyte for Organic Electrochemical Synaptic Transistors with Long‐Term Memory and Bionic Sensing Capabilities"
+  },
+  "10.1002/adma.76081": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-11T13:01:43.908765+00:00",
+    "title": "Water‐Soluble Ba(NO 3 ) 2 SCs Enable Monolithic Integration for Low‐Dose X‐Ray Flat‐Panel Imaging"
   },
   "10.1002/advs.202519007": {
     "journal": "Advanced Science",
@@ -2519,6 +2544,11 @@
     "sent_at": "2026-10-14T02:55:50.168299+00:00",
     "title": "Emergent Phenomena in Wurtzite Ferroelectric Semiconductors"
   },
+  "10.1021/acsnano.6c15577": {
+    "journal": "ACS Nano",
+    "sent_at": "2026-12-11T13:01:43.908765+00:00",
+    "title": "Dipole Engineering Enables Barrier-Free n- and p-Type Contacts for 2D Electronics"
+  },
   "10.1021/acsnano.6c15944": {
     "journal": "ACS Nano",
     "sent_at": "2026-12-08T09:15:02.557955+00:00",
@@ -3029,6 +3059,11 @@
     "sent_at": "2026-11-22T04:22:10.981089+00:00",
     "title": "Localized strain-engineered 1D electron guides in 2D MoS2 devices with synaptic memory and high-mobility transistor functionalities"
   },
+  "10.1038/s41467-026-79717-w": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-11T13:01:43.908765+00:00",
+    "title": "Spin orientation switching in anion-ordered layered perovskite Pb3Fe2O5F2"
+  },
   "10.1038/s41467-026-79948-x": {
     "journal": "Nature Communications",
     "sent_at": "2026-12-06T05:04:17.714815+00:00",
@@ -3203,6 +3238,21 @@
     "journal": "Nature Electronics",
     "sent_at": "2026-11-12T05:07:54.614268+00:00",
     "title": "Designing additives for perovskite transistors using molecular polarity as a guide"
+  },
+  "10.1038/s41928-026-01754-6": {
+    "journal": "Nature Electronics",
+    "sent_at": "2026-12-11T13:01:43.908765+00:00",
+    "title": "TSMC’s A14 platform extends scaling beyond the transistor level"
+  },
+  "10.1038/s41928-026-01756-4": {
+    "journal": "Nature Electronics",
+    "sent_at": "2026-12-11T13:01:43.908765+00:00",
+    "title": "Atomically thin channels for ferroelectric 3D NAND"
+  },
+  "10.1038/s41928-026-01762-6": {
+    "journal": "Nature Electronics",
+    "sent_at": "2026-12-11T13:01:43.908765+00:00",
+    "title": "Interfacing MoS2 with oxide dielectrics in gate-all-around transistors"
   },
   "10.1126/sciadv.adq8840": {
     "journal": "Science Advances",

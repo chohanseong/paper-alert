@@ -1154,10 +1154,30 @@
     "sent_at": "2026-12-09T08:51:23.201262+00:00",
     "title": "Neuromorphic Synapses Enabled by a Chiral Topological Semimetal"
   },
+  "10.1002/adfm.80162": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-15T17:50:34.831961+00:00",
+    "title": "An Anti‐Glare High‐Contrast Retinomorphic Eye With Segmented Visual Fields Based on Intrinsically Controllable Photo‐Excitatory/Inhibitory Neuromorphic Devices"
+  },
   "10.1002/adfm.80169": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-11T13:01:43.908765+00:00",
     "title": "STT‐MRAM Spiking Sensor for Neuromorphic Cross‐Modal Magneto‐Thermal Perception"
+  },
+  "10.1002/adfm.80246": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-15T17:50:34.831961+00:00",
+    "title": "Graphene Aqueous Chemimemristor for Robust Electrochemical Reservoir Computing"
+  },
+  "10.1002/adfm.80269": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-15T17:50:34.831961+00:00",
+    "title": "Polymorphism Controls Doping and Transport Properties in Oriented PBTTT‐ 8 O Films"
+  },
+  "10.1002/adfm.80324": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-15T17:50:34.831961+00:00",
+    "title": "Ultrathin IWO Ferroelectric Thin‐Film Transistors for Rich Temporal Feature Representation"
   },
   "10.1002/adma.73801": {
     "journal": "Advanced Materials",
@@ -1624,6 +1644,11 @@
     "sent_at": "2026-12-01T13:23:36.701507+00:00",
     "title": "Engineering Material and Device Dynamics Toward Neuromorphic Intelligence"
   },
+  "10.1002/adma.75856": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-15T17:50:34.831961+00:00",
+    "title": "Integrated Thermopile Detector and Memristor System for UV–Infrared Hybrid Near‐Sensor and In‐Sensor Visual Neuromorphic Computing"
+  },
   "10.1002/adma.75868": {
     "journal": "Advanced Materials",
     "sent_at": "2026-12-01T13:23:36.701507+00:00",
@@ -1643,6 +1668,11 @@
     "journal": "Advanced Materials",
     "sent_at": "2026-12-01T13:23:36.701507+00:00",
     "title": "Reconfigurable Ferroelectric Van der Waals Heterostructure for Noise‐Robust Neuromorphic Motion Inference"
+  },
+  "10.1002/adma.75939": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-15T17:50:34.831961+00:00",
+    "title": "An Organic Silent Synapse With Neuromodulated Nanobiointerface for Efficient In Vivo and On‐Chip Incremental Learning"
   },
   "10.1002/adma.75980": {
     "journal": "Advanced Materials",
@@ -1678,6 +1708,21 @@
     "journal": "Advanced Materials",
     "sent_at": "2026-12-11T13:01:43.908765+00:00",
     "title": "Water‐Soluble Ba(NO 3 ) 2 SCs Enable Monolithic Integration for Low‐Dose X‐Ray Flat‐Panel Imaging"
+  },
+  "10.1002/adma.76087": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-15T17:50:34.831961+00:00",
+    "title": "Enzymatic Degradation of Conjugated Polymer Thin Films for Electrochemical Transistors"
+  },
+  "10.1002/adma.76115": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-15T17:50:34.831961+00:00",
+    "title": "Wafer‐Scale p‐Type WSe 2 Transistors With Nearly Ideal Semiconductor–Dielectric Interface"
+  },
+  "10.1002/adma.76116": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-15T17:50:34.831961+00:00",
+    "title": "Antiferroelectrics: A New Class of Highly Efficient Piezocatalysts"
   },
   "10.1002/advs.202519007": {
     "journal": "Advanced Science",
@@ -2359,10 +2404,20 @@
     "sent_at": "2026-10-15T02:35:38.289857+00:00",
     "title": "Unified Single-Transistor Cell for Multimode Reconfigurable Logic and Ternary In-Memory Search"
   },
+  "10.1021/acsnano.6c08589": {
+    "journal": "ACS Nano",
+    "sent_at": "2026-12-15T17:50:34.831961+00:00",
+    "title": "Programming Interfacial Capacitance by Monolayer Covalent Organic Frameworks for Ion-Electron Transduction"
+  },
   "10.1021/acsnano.6c08876": {
     "journal": "ACS Nano",
     "sent_at": "2026-09-15T02:44:03.112887+00:00",
     "title": "Chiral Morphology in MoS2 Nanostructures for Spin-Polarized Bifunctional Oxygen Electrocatalysis"
+  },
+  "10.1021/acsnano.6c08917": {
+    "journal": "ACS Nano",
+    "sent_at": "2026-12-15T17:50:34.831961+00:00",
+    "title": "Ionically Programmable Neuromorphic Polymers for Human-like Forgetting and Memory Regulation"
   },
   "10.1021/acsnano.6c08923": {
     "journal": "ACS Nano",
@@ -3104,6 +3159,11 @@
     "sent_at": "2026-12-11T13:01:43.908765+00:00",
     "title": "Spin orientation switching in anion-ordered layered perovskite Pb3Fe2O5F2"
   },
+  "10.1038/s41467-026-79886-8": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-15T17:50:34.831961+00:00",
+    "title": "Memory formation requires Rab3-mediated presynaptic depression"
+  },
   "10.1038/s41467-026-79948-x": {
     "journal": "Nature Communications",
     "sent_at": "2026-12-06T05:04:17.714815+00:00",
@@ -3134,10 +3194,20 @@
     "sent_at": "2026-12-07T05:30:35.982956+00:00",
     "title": "High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing"
   },
+  "10.1038/s41467-026-80374-2": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-15T17:50:34.831961+00:00",
+    "title": "Bipolar physical reservoir computing for intrinsic processing of signed temporal signals"
+  },
   "10.1038/s41467-026-80577-7": {
     "journal": "Nature Communications",
     "sent_at": "2026-12-08T09:15:02.557955+00:00",
     "title": "Ferroelectric transistor and dipole-valve based on atomically thin α-In2Se3"
+  },
+  "10.1038/s41467-026-81059-6": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-15T17:50:34.831961+00:00",
+    "title": "Author Correction: Confined-hydrogel fluidic memristor crossbar array for neuromorphic computing"
   },
   "10.1038/s41563-026-02719-y": {
     "journal": "Nature Materials",

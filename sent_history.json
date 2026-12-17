@@ -1674,6 +1674,11 @@
     "sent_at": "2026-12-15T17:50:34.831961+00:00",
     "title": "An Organic Silent Synapse With Neuromodulated Nanobiointerface for Efficient In Vivo and On‐Chip Incremental Learning"
   },
+  "10.1002/adma.75962": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-17T04:05:27.240807+00:00",
+    "title": "Engineering MXene/GaN Interface for Next‐Generation Wide Bandgap Semiconductor Devices"
+  },
   "10.1002/adma.75980": {
     "journal": "Advanced Materials",
     "sent_at": "2026-12-04T12:18:39.650732+00:00",
@@ -2319,6 +2324,11 @@
     "sent_at": "2026-12-16T10:43:52.627072+00:00",
     "title": "Van der Waals Integration of Transferred SiO 2 Dielectric for High‐Performance MoS 2 Transistors"
   },
+  "10.1002/advs.79387": {
+    "journal": "Advanced Science",
+    "sent_at": "2026-12-17T04:05:27.240807+00:00",
+    "title": "Wearable Transcranial Focused Ultrasound Neuromodulation of the Primary Motor Cortex Promotes Motor Recovery After Ischemic Stroke"
+  },
   "10.1021/acsnano.5c06178": {
     "journal": "ACS Nano",
     "sent_at": "2026-08-14T01:15:27.558660+00:00",
@@ -2673,6 +2683,11 @@
     "journal": "ACS Nano",
     "sent_at": "2026-12-16T10:43:52.627072+00:00",
     "title": "Direct Growth of Transition Metal Dichalcogenide/Diamond Heterostructures with Surface-Termination-Controlled Carrier Type"
+  },
+  "10.1021/acsnano.6c17129": {
+    "journal": "ACS Nano",
+    "sent_at": "2026-12-17T04:05:27.240807+00:00",
+    "title": "Vertically Stacked WSe 2 Complementary Field-Effect Transistors Enabled by Al 2 O 3 Charge-Transfer Doping and Thickness-Controlled Monolayer Stacking"
   },
   "10.1021/acsnano.6c17213": {
     "journal": "ACS Nano",
@@ -3179,6 +3194,11 @@
     "sent_at": "2026-12-06T05:04:17.714815+00:00",
     "title": "Neuronal coupling of CG and non-CG DNA methylation is an evolutionarily conserved mechanism linking aging, development, and synaptic function"
   },
+  "10.1038/s41467-026-80134-2": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-17T04:05:27.240807+00:00",
+    "title": "Electric field control of anisotropic spin traffic between spin-filtering and magnon-scattering in a layered antiferromagnet"
+  },
   "10.1038/s41467-026-80145-z": {
     "journal": "Nature Communications",
     "sent_at": "2026-12-10T12:20:36.130176+00:00",
@@ -3198,6 +3218,11 @@
     "journal": "Nature Communications",
     "sent_at": "2026-12-12T13:10:44.524389+00:00",
     "title": "Investigating genetic overlap between multidimensional pain and suicidal behaviors in over 2 million individuals"
+  },
+  "10.1038/s41467-026-80296-z": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-17T04:05:27.240807+00:00",
+    "title": "Revealing oxygen-mediated polar transition at sub-0.2-Å resolution"
   },
   "10.1038/s41467-026-80330-0": {
     "journal": "Nature Communications",
@@ -3569,6 +3594,11 @@
     "sent_at": "2026-08-22T00:46:43.074646+00:00",
     "title": "Molecular-driven lead-free halide photoferroelectric solid solution for high-temperature sensitive self-powered x-ray detection"
   },
+  "10.1126/sciadv.aef9853": {
+    "journal": "Science Advances",
+    "sent_at": "2026-12-17T04:05:27.240807+00:00",
+    "title": "Uncovering the basis of human connectome complexity: The role of neuronal morphology"
+  },
   "10.1126/sciadv.aef9861": {
     "journal": "Science Advances",
     "sent_at": "2026-10-03T03:08:18.632185+00:00",
@@ -3624,6 +3654,11 @@
     "sent_at": "2026-09-17T02:42:54.625155+00:00",
     "title": "Topology, imaging, and emergent phenomena of spin textures"
   },
+  "10.1126/sciadv.aeg8814": {
+    "journal": "Science Advances",
+    "sent_at": "2026-12-17T04:05:27.240807+00:00",
+    "title": "Dense synapse-resolution connectomes: From fruit fly to zebrafish and mouse"
+  },
   "10.1126/sciadv.aeg9893": {
     "journal": "Science Advances",
     "sent_at": "2026-09-17T02:42:54.625155+00:00",
@@ -3638,6 +3673,11 @@
     "journal": "Science Advances",
     "sent_at": "2026-10-31T03:30:38.202193+00:00",
     "title": "Electric field–controlled spin transport in a topological insulator interfaced with a ferroelectric antiferromagnet"
+  },
+  "10.1126/sciadv.aeh2174": {
+    "journal": "Science Advances",
+    "sent_at": "2026-12-17T04:05:27.240807+00:00",
+    "title": "Cortical dynamics in macaque: Conserved organization, heterochronic maturation, and neurochemical constraints"
   },
   "10.1126/sciadv.aeh3751": {
     "journal": "Science Advances",
@@ -3724,6 +3764,11 @@
     "sent_at": "2026-11-21T05:00:16.326408+00:00",
     "title": "Flexible megahertz low-power complementary circuits based on nanoscale organic transistors"
   },
+  "10.1126/sciadv.aei4901": {
+    "journal": "Science Advances",
+    "sent_at": "2026-12-17T04:05:27.240807+00:00",
+    "title": "The C. elegans connectome at 40: Where now?"
+  },
   "10.1126/sciadv.aei7313": {
     "journal": "Science Advances",
     "sent_at": "2026-11-21T05:00:16.326408+00:00",
@@ -3738,6 +3783,11 @@
     "journal": "Science Advances",
     "sent_at": "2026-11-12T05:07:54.614268+00:00",
     "title": "Boosting stability and charge transfer of conducting polymer poly(benzodifurandione) (PBFDO) through complementary topology"
+  },
+  "10.1126/sciadv.aej1304": {
+    "journal": "Science Advances",
+    "sent_at": "2026-12-17T04:05:27.240807+00:00",
+    "title": "A skin-integrated thermo-mechanical multimodal array transducer for haptic stimulations"
   },
   "10.1126/sciadv.aej1637": {
     "journal": "Science Advances",
@@ -3763,6 +3813,11 @@
     "journal": "Science Advances",
     "sent_at": "2026-12-12T13:10:44.524389+00:00",
     "title": "Learning nonlinear heterogeneity in physical Kolmogorov-Arnold networks"
+  },
+  "10.1126/sciadv.aej6508": {
+    "journal": "Science Advances",
+    "sent_at": "2026-12-17T04:05:27.240807+00:00",
+    "title": "Multiscale and multimodal connectomes of the mouse brain"
   },
   "10.1126/sciadv.aej6790": {
     "journal": "Science Advances",

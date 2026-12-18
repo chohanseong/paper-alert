@@ -1174,10 +1174,20 @@
     "sent_at": "2026-12-15T17:50:34.831961+00:00",
     "title": "Polymorphism Controls Doping and Transport Properties in Oriented PBTTT‐ 8 O Films"
   },
+  "10.1002/adfm.80300": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-18T03:26:07.380603+00:00",
+    "title": "Dual‐Mode Bipolar Ommatidia: From Unit Device to Bionic Compound Eye Toward Robotic UV Arc Detection"
+  },
   "10.1002/adfm.80324": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-15T17:50:34.831961+00:00",
     "title": "Ultrathin IWO Ferroelectric Thin‐Film Transistors for Rich Temporal Feature Representation"
+  },
+  "10.1002/adfm.80367": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-18T03:26:07.380603+00:00",
+    "title": "Giant Piezo‑Photocatalytic Activity of Incomplete‑Reaction‑Derived Narrow‑Bandgap CaBi 2 Nb 2 O 9 ‐Based Materials"
   },
   "10.1002/adma.73801": {
     "journal": "Advanced Materials",
@@ -1728,6 +1738,11 @@
     "journal": "Advanced Materials",
     "sent_at": "2026-12-15T17:50:34.831961+00:00",
     "title": "Antiferroelectrics: A New Class of Highly Efficient Piezocatalysts"
+  },
+  "10.1002/adma.76121": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-18T03:26:07.380603+00:00",
+    "title": "Highly Pure Ferroelectric Orthorhombic Phase through Strain Engineering in Hf 0.5 Zr 0.5 O 2 Thin Films With Low‐Power Switching"
   },
   "10.1002/advs.202519007": {
     "journal": "Advanced Science",
@@ -2719,6 +2734,11 @@
     "sent_at": "2026-11-14T04:20:46.015746+00:00",
     "title": "Sulfur Doping-Induced Surface Reconstruction of High-Entropy Composites Boosts Bifunctional Oxygen Electrocatalysis for Zinc-Air Batteries"
   },
+  "10.1021/acsnano.6c20996": {
+    "journal": "ACS Nano",
+    "sent_at": "2026-12-18T03:26:07.380603+00:00",
+    "title": "Three-Terminal MoS2 Charge-Trap Synaptic Transistors for Hardware-Aware Lightweight Transformer Computing"
+  },
   "10.1038/s41467-026-74906-z": {
     "journal": "Nature Communications",
     "sent_at": "2026-08-13T01:16:09.411054+00:00",
@@ -3184,6 +3204,11 @@
     "sent_at": "2026-12-11T13:01:43.908765+00:00",
     "title": "Spin orientation switching in anion-ordered layered perovskite Pb3Fe2O5F2"
   },
+  "10.1038/s41467-026-79814-w": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-18T03:26:07.380603+00:00",
+    "title": "Author Correction: Ultrahigh-power-density flexible piezoelectric energy harvester based on freestanding ferroelectric oxide thin films"
+  },
   "10.1038/s41467-026-79886-8": {
     "journal": "Nature Communications",
     "sent_at": "2026-12-15T17:50:34.831961+00:00",
@@ -3234,6 +3259,11 @@
     "sent_at": "2026-12-15T17:50:34.831961+00:00",
     "title": "Bipolar physical reservoir computing for intrinsic processing of signed temporal signals"
   },
+  "10.1038/s41467-026-80558-w": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-18T03:26:07.380603+00:00",
+    "title": "Genetically encoded postsynaptic protein synthesis inhibitor demonstrates the essential role of local translation in synaptic plasticity and memory"
+  },
   "10.1038/s41467-026-80577-7": {
     "journal": "Nature Communications",
     "sent_at": "2026-12-08T09:15:02.557955+00:00",
@@ -3248,6 +3278,11 @@
     "journal": "Nature Communications",
     "sent_at": "2026-12-15T17:50:34.831961+00:00",
     "title": "Author Correction: Confined-hydrogel fluidic memristor crossbar array for neuromorphic computing"
+  },
+  "10.1038/s41467-026-81253-6": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-18T03:26:07.380603+00:00",
+    "title": "Antiphase boundary-engineered ferroelectric domain wall hopping and electronic transport"
   },
   "10.1038/s41563-026-02719-y": {
     "journal": "Nature Materials",
@@ -3833,5 +3868,10 @@
     "journal": "Science Advances",
     "sent_at": "2026-10-03T03:08:18.632185+00:00",
     "title": "Erratum for the Research Article “AAGGG repeat expansions trigger RFC1-independent synaptic dysregulation in human CANVAS neurons” by C. Maltby et al."
+  },
+  "10.21203/rs.3.rs-8716652/v1": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-18T03:26:07.380603+00:00",
+    "title": "Bipolar physical reservoir computing for intrinsic processing of signed temporal signals"
   }
 }

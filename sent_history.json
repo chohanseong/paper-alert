@@ -1184,6 +1184,11 @@
     "sent_at": "2026-12-15T17:50:34.831961+00:00",
     "title": "Ultrathin IWO Ferroelectric Thin‐Film Transistors for Rich Temporal Feature Representation"
   },
+  "10.1002/adfm.80331": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-19T03:20:39.511175+00:00",
+    "title": "Epitaxial Li 4 Ti 5 O 12 Synaptic Transistors With Metastable Li Occupation for Dynamic Neuromorphic Computing"
+  },
   "10.1002/adfm.80367": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-18T03:26:07.380603+00:00",
@@ -1743,6 +1748,11 @@
     "journal": "Advanced Materials",
     "sent_at": "2026-12-18T03:26:07.380603+00:00",
     "title": "Highly Pure Ferroelectric Orthorhombic Phase through Strain Engineering in Hf 0.5 Zr 0.5 O 2 Thin Films With Low‐Power Switching"
+  },
+  "10.1002/adma.76146": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-19T03:20:39.511175+00:00",
+    "title": "Emerging Lead Halide Frameworks"
   },
   "10.1002/advs.202519007": {
     "journal": "Advanced Science",
@@ -2498,6 +2508,11 @@
     "journal": "ACS Nano",
     "sent_at": "2026-09-24T02:29:23.646862+00:00",
     "title": "Quantifying Variability, Symmetry, and Nonlinearity of Protonic Electrochemical Random-Access Memory for Hardware Neural Network Training"
+  },
+  "10.1021/acsnano.6c10176": {
+    "journal": "ACS Nano",
+    "sent_at": "2026-12-19T03:20:39.511175+00:00",
+    "title": "Direct Nanoscale Imaging of Local Polarization-Switching Kinetics in HZO"
   },
   "10.1021/acsnano.6c10356": {
     "journal": "ACS Nano",

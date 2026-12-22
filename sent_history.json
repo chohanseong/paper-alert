@@ -2344,6 +2344,11 @@
     "sent_at": "2026-12-14T11:48:14.859518+00:00",
     "title": "MDGA2 in the RMTg‐DRN Circuit Mediates Alcohol Withdrawal‐Induced Hyperalgesia and Negative Affect"
   },
+  "10.1002/advs.79335": {
+    "journal": "Advanced Science",
+    "sent_at": "2026-12-22T05:01:22.721221+00:00",
+    "title": "Astrocytic SRSF10 Protects Against Cerebral Ischemic Injury by Suppressing ABCA1‐Mediated Aberrant Synaptic Engulfment"
+  },
   "10.1002/advs.79347": {
     "journal": "Advanced Science",
     "sent_at": "2026-12-14T11:48:14.859518+00:00",
@@ -2428,6 +2433,11 @@
     "journal": "ACS Nano",
     "sent_at": "2026-11-11T03:58:59.261539+00:00",
     "title": "Truly Asynchronous and One-Hot Constraint Probabilistic Potts Computing with Floating-Body Metal–Oxide–Semiconductor Field-Effect Transistors"
+  },
+  "10.1021/acsnano.6c07811": {
+    "journal": "ACS Nano",
+    "sent_at": "2026-12-22T05:01:22.721221+00:00",
+    "title": "Correction to “Twisted Light-Driven Exciton Dissociation for Enhanced Photoresponse in Monolayer MoS2 Transistors”"
   },
   "10.1021/acsnano.6c08315": {
     "journal": "ACS Nano",
@@ -3244,6 +3254,11 @@
     "sent_at": "2026-12-06T05:04:17.714815+00:00",
     "title": "Neuronal coupling of CG and non-CG DNA methylation is an evolutionarily conserved mechanism linking aging, development, and synaptic function"
   },
+  "10.1038/s41467-026-80124-4": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-22T05:01:22.721221+00:00",
+    "title": "Neuronal activation triggers rapid biphasic FMRP-mediated translational control coupling synaptic and nuclear responses"
+  },
   "10.1038/s41467-026-80134-2": {
     "journal": "Nature Communications",
     "sent_at": "2026-12-17T04:05:27.240807+00:00",
@@ -3313,6 +3328,11 @@
     "journal": "Nature Communications",
     "sent_at": "2026-12-18T03:26:07.380603+00:00",
     "title": "Antiphase boundary-engineered ferroelectric domain wall hopping and electronic transport"
+  },
+  "10.1038/s41467-026-81301-1": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-22T05:01:22.721221+00:00",
+    "title": "Gap-intercalated contacts enable high-gain two-dimensional analog transistors"
   },
   "10.1038/s41563-026-02719-y": {
     "journal": "Nature Materials",

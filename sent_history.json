@@ -1194,6 +1194,11 @@
     "sent_at": "2026-12-18T03:26:07.380603+00:00",
     "title": "Giant Piezo‑Photocatalytic Activity of Incomplete‑Reaction‑Derived Narrow‑Bandgap CaBi 2 Nb 2 O 9 ‐Based Materials"
   },
+  "10.1002/adfm.80377": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-23T04:17:06.353013+00:00",
+    "title": "Interface‐Mediated Stochastic Switching and Reservoir Dynamics in SWIR Organic Photodetectors"
+  },
   "10.1002/adma.73801": {
     "journal": "Advanced Materials",
     "sent_at": "2026-08-09T01:05:59.833279+00:00",
@@ -1753,6 +1758,11 @@
     "journal": "Advanced Materials",
     "sent_at": "2026-12-19T03:20:39.511175+00:00",
     "title": "Emerging Lead Halide Frameworks"
+  },
+  "10.1002/adma.76195": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-23T04:17:06.353013+00:00",
+    "title": "Nanostructured Lead‐Free Oxide Films With Large Quasi‐Linear Electrostrain for Substrate‐Decoupled Multimodal Human–Machine Interfaces"
   },
   "10.1002/advs.202519007": {
     "journal": "Advanced Science",
@@ -2709,6 +2719,11 @@
     "sent_at": "2026-10-30T03:46:58.567202+00:00",
     "title": "Dopant-Enhanced Polarization in ReS2 Field-Effect Transistor"
   },
+  "10.1021/acsnano.6c16173": {
+    "journal": "ACS Nano",
+    "sent_at": "2026-12-23T04:17:06.353013+00:00",
+    "title": "Deterministic Formation of Rhenium-Vacancy Complexes in Monolayer MoS2"
+  },
   "10.1021/acsnano.6c16642": {
     "journal": "ACS Nano",
     "sent_at": "2026-11-13T04:23:30.074406+00:00",
@@ -3313,6 +3328,11 @@
     "journal": "Nature Communications",
     "sent_at": "2026-12-08T09:15:02.557955+00:00",
     "title": "Ferroelectric transistor and dipole-valve based on atomically thin α-In2Se3"
+  },
+  "10.1038/s41467-026-80856-3": {
+    "journal": "Nature Communications",
+    "sent_at": "2026-12-23T04:17:06.353013+00:00",
+    "title": "Aqueous-operable organic neuromorphic devices for biointerfaced sensing and computing"
   },
   "10.1038/s41467-026-80885-y": {
     "journal": "Nature Communications",

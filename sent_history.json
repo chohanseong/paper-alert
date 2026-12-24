@@ -1049,6 +1049,11 @@
     "sent_at": "2026-11-29T04:52:04.316470+00:00",
     "title": "Sharp‐Interface NbO x /HfO 2 Bilayer Memristor Enabling Multilevel States and Synaptic Plasticity for Neuromorphic Computing"
   },
+  "10.1002/adfm.79884": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-24T04:23:40.635797+00:00",
+    "title": "Unlocking Hidden Chiral Phonon in Nonchiral Crystal"
+  },
   "10.1002/adfm.79887": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-11-27T06:02:10.950984+00:00",
@@ -1179,6 +1184,11 @@
     "sent_at": "2026-12-18T03:26:07.380603+00:00",
     "title": "Dual‐Mode Bipolar Ommatidia: From Unit Device to Bionic Compound Eye Toward Robotic UV Arc Detection"
   },
+  "10.1002/adfm.80307": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-24T04:23:40.635797+00:00",
+    "title": "Non‐Volatile Polarity‐Programmable Transistors for Adaptive Computing"
+  },
   "10.1002/adfm.80324": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-15T17:50:34.831961+00:00",
@@ -1198,6 +1208,21 @@
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-23T04:17:06.353013+00:00",
     "title": "Interface‐Mediated Stochastic Switching and Reservoir Dynamics in SWIR Organic Photodetectors"
+  },
+  "10.1002/adfm.80407": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-24T04:23:40.635797+00:00",
+    "title": "A Bee‐Inspired Hemispherical Synaptic Array with Density Surpassing Compound Eyes"
+  },
+  "10.1002/adfm.80420": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-24T04:23:40.635797+00:00",
+    "title": "CMOS‐Compatible Stochastic AlO x ‐Hybrid Based 1T‐1 M Cells for True Random Number Generation and Generative Medical Imaging"
+  },
+  "10.1002/adfm.80467": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-24T04:23:40.635797+00:00",
+    "title": "Electrolyte‐Channel Interface Engineering for Short‐Term and Long‐Term Memory Differentiation in OECTs for Physical Reservoir Computing"
   },
   "10.1002/adma.73801": {
     "journal": "Advanced Materials",
@@ -1759,10 +1784,25 @@
     "sent_at": "2026-12-19T03:20:39.511175+00:00",
     "title": "Emerging Lead Halide Frameworks"
   },
+  "10.1002/adma.76176": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-24T04:23:40.635797+00:00",
+    "title": "Strain‐Mediated Piezoelectric Inversion and Enhanced Coercivity in Freestanding Hafnia Membranes"
+  },
   "10.1002/adma.76195": {
     "journal": "Advanced Materials",
     "sent_at": "2026-12-23T04:17:06.353013+00:00",
     "title": "Nanostructured Lead‐Free Oxide Films With Large Quasi‐Linear Electrostrain for Substrate‐Decoupled Multimodal Human–Machine Interfaces"
+  },
+  "10.1002/adma.76209": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-24T04:23:40.635797+00:00",
+    "title": "A Neuromorphic‐Computing Fiber Arrayed With Organic Electrochemical Transistors"
+  },
+  "10.1002/adma.76228": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-24T04:23:40.635797+00:00",
+    "title": "Correction to “High Iontronic Performance in Organic Electrochemical Transistors Enabled by Intramolecular Noncovalent Interactions”"
   },
   "10.1002/advs.202519007": {
     "journal": "Advanced Science",
@@ -2739,6 +2779,11 @@
     "sent_at": "2026-10-29T03:44:04.270250+00:00",
     "title": "Exceptionally Matched p-SiNW/n-IGZO Complementary Field-Effect Transistors for Monolithic 3D Logic"
   },
+  "10.1021/acsnano.6c16849": {
+    "journal": "ACS Nano",
+    "sent_at": "2026-12-24T04:23:40.635797+00:00",
+    "title": "Cross-Linked Janus Organic Mixed Ionic-Electronic Conductor Film as a Detachable and Stackable Building Block for Reconfigurable Organic Electrochemical Transistors"
+  },
   "10.1021/acsnano.6c17038": {
     "journal": "ACS Nano",
     "sent_at": "2026-12-16T10:43:52.627072+00:00",
@@ -2768,6 +2813,11 @@
     "journal": "ACS Nano",
     "sent_at": "2026-11-12T05:07:54.614268+00:00",
     "title": "ZnO–Te Anti-Ambipolar Switch Integration with Complementary Field-Effect Transistors Enabling a Pull-Middle Architecture for Standard Ternary Inverters"
+  },
+  "10.1021/acsnano.6c18020": {
+    "journal": "ACS Nano",
+    "sent_at": "2026-12-24T04:23:40.635797+00:00",
+    "title": "Hodgkin–Huxley Spiking Neuron Based on Single Magnetic Tunnel Junction for Hardware Spiking Neural Networks"
   },
   "10.1021/acsnano.6c18064": {
     "journal": "ACS Nano",
@@ -3433,6 +3483,11 @@
     "journal": "Nature Nanotechnology",
     "sent_at": "2026-12-09T08:51:23.201262+00:00",
     "title": "Engineering grain boundary commensurability for ferroelectric stabilization in hafnia-based films"
+  },
+  "10.1038/s41565-026-02364-1": {
+    "journal": "Nature Nanotechnology",
+    "sent_at": "2026-12-24T04:23:40.635797+00:00",
+    "title": "Label-free optical differentiation of single diffusing amino acids at picomolar concentrations"
   },
   "10.1038/s41928-026-01680-7": {
     "journal": "Nature Electronics",

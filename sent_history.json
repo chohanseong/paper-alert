@@ -1169,6 +1169,11 @@
     "sent_at": "2026-12-11T13:01:43.908765+00:00",
     "title": "STT‐MRAM Spiking Sensor for Neuromorphic Cross‐Modal Magneto‐Thermal Perception"
   },
+  "10.1002/adfm.80241": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-25T04:02:28.012870+00:00",
+    "title": "Nitrocellulose‐Assisted Low‐Temperature Combustion Synthesis of Electrospun Metal Oxide Nanofibers"
+  },
   "10.1002/adfm.80246": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-15T17:50:34.831961+00:00",
@@ -1209,10 +1214,20 @@
     "sent_at": "2026-12-23T04:17:06.353013+00:00",
     "title": "Interface‐Mediated Stochastic Switching and Reservoir Dynamics in SWIR Organic Photodetectors"
   },
+  "10.1002/adfm.80394": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-25T04:02:28.012870+00:00",
+    "title": "Materials Evolution for Field‐Effect Transistor Gas Sensors: Strategies, Optimization, and Applications"
+  },
   "10.1002/adfm.80407": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-24T04:23:40.635797+00:00",
     "title": "A Bee‐Inspired Hemispherical Synaptic Array with Density Surpassing Compound Eyes"
+  },
+  "10.1002/adfm.80409": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2026-12-25T04:02:28.012870+00:00",
+    "title": "Ferroelectric Screening Charge Dynamics Enable Optically and Thermally Tunable Triboelectric Interfaces"
   },
   "10.1002/adfm.80420": {
     "journal": "Advanced Functional Materials",
@@ -1733,6 +1748,11 @@
     "journal": "Advanced Materials",
     "sent_at": "2026-12-08T09:15:02.557955+00:00",
     "title": "Dual Kinetic‐Thermodynamic Modulation for Energy‐Efficient and Low‐Noise Ionic Neuromorphic Synapse Arrays"
+  },
+  "10.1002/adma.76023": {
+    "journal": "Advanced Materials",
+    "sent_at": "2026-12-25T04:02:28.012870+00:00",
+    "title": "The Plant's Sixth Sense: A Robust Wearable Organic Electrochemical Transistor for Real‐Time Precise Detection of Chemical Stresses"
   },
   "10.1002/adma.76026": {
     "journal": "Advanced Materials",

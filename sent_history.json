@@ -1174,6 +1174,11 @@
     "sent_at": "2026-12-11T13:01:43.908765+00:00",
     "title": "STT‐MRAM Spiking Sensor for Neuromorphic Cross‐Modal Magneto‐Thermal Perception"
   },
+  "10.1002/adfm.80212": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2027-01-01T04:50:51.036928+00:00",
+    "title": "Harnessing the Piezo‐Phototronic Effects in Perovskites for High‐Performance Optoelectronic Devices"
+  },
   "10.1002/adfm.80241": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-25T04:02:28.012870+00:00",
@@ -1224,6 +1229,11 @@
     "sent_at": "2026-12-23T04:17:06.353013+00:00",
     "title": "Interface‐Mediated Stochastic Switching and Reservoir Dynamics in SWIR Organic Photodetectors"
   },
+  "10.1002/adfm.80392": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2027-01-01T04:50:51.036928+00:00",
+    "title": "In 2 Se 3 Ferroelectric Semiconductors: Controllable Growth, Multiphysics Modulation, and Neuromorphic Computing"
+  },
   "10.1002/adfm.80394": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-25T04:02:28.012870+00:00",
@@ -1249,6 +1259,16 @@
     "sent_at": "2026-12-24T04:23:40.635797+00:00",
     "title": "Electrolyte‐Channel Interface Engineering for Short‐Term and Long‐Term Memory Differentiation in OECTs for Physical Reservoir Computing"
   },
+  "10.1002/adfm.80494": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2027-01-01T04:50:51.036928+00:00",
+    "title": "Intelligent Synapse With Multi‐Level States Realized by Perpendicular Magnetic Nanodot Devices for Neuromorphic Computing"
+  },
+  "10.1002/adfm.80497": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2027-01-01T04:50:51.036928+00:00",
+    "title": "Citric Acid‐Based Polyester:PEDOT OECTs: From Flexible Sensors to a Portable Biosensing Platform"
+  },
   "10.1002/adfm.80500": {
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-30T04:24:57.356401+00:00",
@@ -1263,6 +1283,11 @@
     "journal": "Advanced Functional Materials",
     "sent_at": "2026-12-30T04:24:57.356401+00:00",
     "title": "Organic Light‐Emitting Transistors: Molecular Design and Device Physics of Charge–Exciton–Photon Modulation"
+  },
+  "10.1002/adfm.80581": {
+    "journal": "Advanced Functional Materials",
+    "sent_at": "2027-01-01T04:50:51.036928+00:00",
+    "title": "Gate‐Tunable Metaplasticity in a Hydrogen‐Doped Amorphous In‐Sn‐Zn‐O Charge‐Trap Memtransistor"
   },
   "10.1002/adma.73801": {
     "journal": "Advanced Materials",
@@ -1874,6 +1899,11 @@
     "sent_at": "2026-12-30T04:24:57.356401+00:00",
     "title": "Quadruple Potential Wells Harnessed by Sulfur‐Vacancy‐Engineered Ferroelectrics to Trigger Anoikis for Cancer Immunotherapy"
   },
+  "10.1002/adma.76338": {
+    "journal": "Advanced Materials",
+    "sent_at": "2027-01-01T04:50:51.036928+00:00",
+    "title": "Intrinsic and Engineered Ion‐Dependent Response in Organic Electrochemical Transistors"
+  },
   "10.1002/advs.202519007": {
     "journal": "Advanced Science",
     "sent_at": "2026-09-30T03:16:48.007856+00:00",
@@ -2229,6 +2259,11 @@
     "sent_at": "2026-10-16T02:30:37.725495+00:00",
     "title": "Temporally Correlated Stochastic Spiking Neural Networks Enabled by 2D Ferroelectric Synapse‐Neuron Integration"
   },
+  "10.1002/advs.78327": {
+    "journal": "Advanced Science",
+    "sent_at": "2027-01-01T04:50:51.036928+00:00",
+    "title": "Epigenetic Reprogramming of Microglia Drives Synaptic Pruning and Cognitive Impairment in Fetal Growth Restriction Offspring via the DUSP7/ERK Pathway"
+  },
   "10.1002/advs.78344": {
     "journal": "Advanced Science",
     "sent_at": "2026-10-19T02:37:58.684890+00:00",
@@ -2434,6 +2469,11 @@
     "sent_at": "2026-12-07T05:30:35.982956+00:00",
     "title": "Wireless Activation of Retinal Ganglion Cells Ex Vivo With Magnetoelectric Nanoparticles"
   },
+  "10.1002/advs.79184": {
+    "journal": "Advanced Science",
+    "sent_at": "2027-01-01T04:50:51.036928+00:00",
+    "title": "Transplantation of Human Induced Pluripotent Stem Cell (hiPSC)‐Derived Motor Cortical Neurons Promotes Long‐Term Neuroanatomical Reconstruction of Motor Cortical Pathways After Traumatic Brain Injury"
+  },
   "10.1002/advs.79192": {
     "journal": "Advanced Science",
     "sent_at": "2026-12-09T08:51:23.201262+00:00",
@@ -2493,6 +2533,11 @@
     "journal": "Advanced Science",
     "sent_at": "2026-12-26T04:01:16.577257+00:00",
     "title": "Polar‐Correlation Reconstruction for Field‐Efficient Capacitive Energy Storage"
+  },
+  "10.1002/advs.79575": {
+    "journal": "Advanced Science",
+    "sent_at": "2027-01-01T04:50:51.036928+00:00",
+    "title": "Echinacoside Mitigates Radiation‐Induced Brain Injury by Suppressing MAPK/Th17‐Driven Neuroinflammation and Preserving Blood‐Brain Barrier Integrity"
   },
   "10.1021/acsnano.5c06178": {
     "journal": "ACS Nano",
@@ -2688,6 +2733,11 @@
     "journal": "ACS Nano",
     "sent_at": "2026-10-21T02:43:48.881033+00:00",
     "title": "Monolithic 3D Stacked Carbon Nanotube/Indium–Tin–Oxide Complementary Transistors for High-Frequency Logic and Sense Amplifier Integration with Memory"
+  },
+  "10.1021/acsnano.6c11732": {
+    "journal": "ACS Nano",
+    "sent_at": "2027-01-01T04:50:51.036928+00:00",
+    "title": "Correction to “Phase-Engineered In2Se3 Ferroelectric P-N Junctions in Phototransistors for Ultra-Low Power and Multiscale Reservoir Computing”"
   },
   "10.1021/acsnano.6c11805": {
     "journal": "ACS Nano",
@@ -2918,6 +2968,11 @@
     "journal": "ACS Nano",
     "sent_at": "2026-12-29T05:27:49.070873+00:00",
     "title": "Graded Source/Drain Contact Doping Reconciles Ohmic Contacts and High-Field Reliability in MoS2 Transistors"
+  },
+  "10.1021/acsnano.6c20818": {
+    "journal": "ACS Nano",
+    "sent_at": "2027-01-01T04:50:51.036928+00:00",
+    "title": "Interfacial Native Oxide Enables Direct Integration of Ultrathin Hf0.5Zr0.5O2 with p -Type WSe2 Ferroelectric Field-Effect Transistors"
   },
   "10.1021/acsnano.6c20996": {
     "journal": "ACS Nano",
